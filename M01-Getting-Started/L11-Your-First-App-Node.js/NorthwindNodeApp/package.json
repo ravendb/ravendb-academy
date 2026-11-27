@@ -1,0 +1,13 @@
+{
+  "name": "northwindnodeapp",
+  "version": "1.0.0",
+  "description": "RavenDB Academy M01-L11: Your First App in Node.js",
+  "main": "app.mjs",
+  "scripts": {
+    "start": "node app.mjs"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "ravendb": "^7.2.9"
+  }
+}
