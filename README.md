@@ -12,4 +12,4 @@ This is where you'll find the materials for our RavenDB video courses: sample co
 | [M01](M01-Getting-Started) | Getting Started |
 
 
-Happy learning! 🧡
+Happy learning! 💙
