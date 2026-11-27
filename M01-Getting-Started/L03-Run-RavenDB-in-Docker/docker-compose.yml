@@ -1,0 +1,21 @@
+# RavenDB for local development.
+# Usage: copy .env.example to .env, paste your Developer license, then run:
+#   docker compose up
+# Studio: http://localhost:8080
+services:
+  ravendb:
+    image: ravendb/ravendb:latest
+    ports:
+      - "8080:8080"
+    volumes:
+      - ravendb-data:/var/lib/ravendb/data
+      - ravendb-config:/etc/ravendb
+    environment:
+      RAVEN_Setup_Mode: None
+      RAVEN_License_Eula_Accepted: "true"
+      RAVEN_License: ${RAVEN_LICENSE}
+      RAVEN_Security_UnsecuredAccessAllowed: PrivateNetwork
+
+volumes:
+  ravendb-data:
+  ravendb-config:
