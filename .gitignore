@@ -1,0 +1,16 @@
+# Secrets (copy .env.example to .env and keep it local)
+.env
+
+# .NET
+bin/
+obj/
+
+# Java / Maven
+target/
+
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+.venv/
