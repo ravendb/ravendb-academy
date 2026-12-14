@@ -11,7 +11,9 @@ import java.util.List;
 public class App {
     public static void main(String[] args) {
         IDocumentStore store = new DocumentStore("http://localhost:8080", "Northwind");
-        // The Northwind documents use PascalCase field names, so tell the client to use them.
+        // The Northwind documents use PascalCase field names (ShipTo, OrderedAt), while Java
+        // properties are camelCase. This naming strategy maps one to the other.
+        // Note: Order.id is marked @JsonIgnore so it is not written into the document body.
         store.getConventions().getEntityMapper()
                 .setPropertyNamingStrategy(new JsonExtensions.DotNetNamingStrategy());
         store.initialize();

@@ -1,9 +1,14 @@
 package org.example;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+
 import java.util.Date;
 import java.util.List;
 
 public class Order {
+    // The ID lives in the document metadata (@id), not in the document body.
+    // Without @JsonIgnore, DotNetNamingStrategy renames it to "Id" and it leaks into the JSON.
+    @JsonIgnore
     private String id;
     private String company;
     private String employee;
