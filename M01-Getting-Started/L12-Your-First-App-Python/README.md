@@ -53,6 +53,10 @@ class Order:
     def __init__(self, **fields):
         self.__dict__.update(fields)
 
+    @classmethod
+    def from_json(cls, json_dict):
+        return cls(Id=None, **json_dict)
+
 
 store = DocumentStore(urls=["http://localhost:8080"], database="Northwind")
 store.initialize()
@@ -60,7 +64,7 @@ print("Store ready for database: " + store.database)
 ```
 
 - **The tiny Order class** has no fields of its own. It keeps whatever fields the document has, so when we save a document, nothing gets lost. RavenDB uses the class name to decide which collection a document goes to: an `Order` goes to the `Orders` collection.
-- **Field names** stay exactly as they are in the Northwind documents, like `ShipTo` and `Company`.
+- **The `from_json` method** tells the client how to turn a document from the server into an `Order`. Without it, the Python client converts field names to snake_case (`ShipTo` would become `ship_to`) and doesn't fill in the `Id` property. With it, field names stay exactly as they are in the Northwind documents, like `ShipTo` and `Company`, and `Id` is set to the document ID when you load it.
 
 In the next steps, add each new piece of code **below** the previous one.
 
