@@ -16,10 +16,11 @@ Open a terminal, go to the folder where you want your app to live, and run:
 ```bash
 mkdir NorthwindPythonApp
 cd NorthwindPythonApp
-pip install ravendb
+echo "ravendb>=7.2" > requirements.txt
+pip install -r requirements.txt
 ```
 
-The client is the [ravendb](https://pypi.org/project/ravendb/) package from PyPI. If you use virtual environments, create and activate one before `pip install`.
+The client is the [ravendb](https://pypi.org/project/ravendb/) package from PyPI, listed in `requirements.txt`. If you use virtual environments, create and activate one before `pip install`.
 
 Now open the project in VS Code (the dot means the current folder):
 
