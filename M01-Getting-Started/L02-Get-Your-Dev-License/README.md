@@ -35,6 +35,22 @@ With your license ready, it's time to run RavenDB. Pick the video that fits you:
 - [Install RavenDB on macOS](../L06-Install-RavenDB-on-macOS)
 - [Set up RavenDB Cloud](../L07-Set-up-RavenDB-Cloud)
 
+### Get the files for this lesson
+
+You can clone the whole repository the usual way:
+
+```bash
+git clone https://github.com/ravendb/ravendb-academy.git
+```
+
+Or, if you only want this lesson, use a sparse clone. It downloads just this folder instead of the whole academy (requires Git 2.25 or newer):
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/ravendb/ravendb-academy.git
+cd ravendb-academy
+git sparse-checkout set M01-Getting-Started/L02-Get-Your-Dev-License
+```
+
 ### Learn more
 
 - [Download RavenDB and get a license](https://ravendb.net/download)

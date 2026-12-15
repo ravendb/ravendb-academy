@@ -58,6 +58,22 @@ Once the server starts, the setup wizard opens in your browser.
 
 If you already use Docker on your Mac, you can skip all of this and run RavenDB in a container. See the video *[Run RavenDB in Docker](../L03-Run-RavenDB-in-Docker)*.
 
+### Get the files for this lesson
+
+You can clone the whole repository the usual way:
+
+```bash
+git clone https://github.com/ravendb/ravendb-academy.git
+```
+
+Or, if you only want this lesson, use a sparse clone. It downloads just this folder instead of the whole academy (requires Git 2.25 or newer):
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/ravendb/ravendb-academy.git
+cd ravendb-academy
+git sparse-checkout set M01-Getting-Started/L06-Install-RavenDB-on-macOS
+```
+
 ### Learn more
 
 - [Download RavenDB](https://ravendb.net/download)

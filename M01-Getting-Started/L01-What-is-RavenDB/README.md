@@ -46,6 +46,22 @@ A single node is a single point of failure. RavenDB has clustering built in: dat
 
 To start building locally, all you need is a free Developer license. Continue with the next video: **[Get Your Dev License](../L02-Get-Your-Dev-License)**.
 
+### Get the files for this lesson
+
+You can clone the whole repository the usual way:
+
+```bash
+git clone https://github.com/ravendb/ravendb-academy.git
+```
+
+Or, if you only want this lesson, use a sparse clone. It downloads just this folder instead of the whole academy (requires Git 2.25 or newer):
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/ravendb/ravendb-academy.git
+cd ravendb-academy
+git sparse-checkout set M01-Getting-Started/L01-What-is-RavenDB
+```
+
 ### Learn more
 
 - [ravendb.net](https://ravendb.net)

@@ -326,6 +326,22 @@ In Studio, open `orders/1-A` to see the new freight value, and check **Indexes**
 
 See [NorthwindJavaApp/src/main/java/org/example/App.java](NorthwindJavaApp/src/main/java/org/example/App.java) for the complete file.
 
+### Get the files for this lesson
+
+You can clone the whole repository the usual way:
+
+```bash
+git clone https://github.com/ravendb/ravendb-academy.git
+```
+
+Or, if you only want this lesson, use a sparse clone. It downloads just this folder instead of the whole academy (requires Git 2.25 or newer):
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/ravendb/ravendb-academy.git
+cd ravendb-academy
+git sparse-checkout set M01-Getting-Started/L10-Your-First-App-Java
+```
+
 ### Learn more
 
 - [Creating a Document Store](https://docs.ravendb.net/client-api/creating-document-store)

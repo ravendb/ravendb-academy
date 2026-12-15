@@ -33,6 +33,22 @@ If your team prefers to sign in with an identity provider it already uses, like 
 
 If you don't want to manage servers, RavenDB Cloud is the easiest way. If you need RavenDB on your own infrastructure, run it yourself. The database is the same either way.
 
+### Get the files for this lesson
+
+You can clone the whole repository the usual way:
+
+```bash
+git clone https://github.com/ravendb/ravendb-academy.git
+```
+
+Or, if you only want this lesson, use a sparse clone. It downloads just this folder instead of the whole academy (requires Git 2.25 or newer):
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/ravendb/ravendb-academy.git
+cd ravendb-academy
+git sparse-checkout set M01-Getting-Started/L07-Set-up-RavenDB-Cloud
+```
+
 ### Learn more
 
 - [RavenDB Cloud](https://cloud.ravendb.net)

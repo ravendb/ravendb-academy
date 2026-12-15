@@ -61,6 +61,22 @@ docker compose up
 - **Port 8080 is already in use:** another app or container is using it. Stop it, or map RavenDB to a different port, for example `-p 8081:8080`, and open `http://localhost:8081`.
 - **Want it to run in the background?** Replace `-it` with `-d` and add `--name ravendb`. Stop it later with `docker stop ravendb`.
 
+### Get the files for this lesson
+
+You can clone the whole repository the usual way:
+
+```bash
+git clone https://github.com/ravendb/ravendb-academy.git
+```
+
+Or, if you only want this lesson, use a sparse clone. It downloads just this folder instead of the whole academy (requires Git 2.25 or newer):
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/ravendb/ravendb-academy.git
+cd ravendb-academy
+git sparse-checkout set M01-Getting-Started/L03-Run-RavenDB-in-Docker
+```
+
 ### Learn more
 
 - [RavenDB documentation: Containers](https://docs.ravendb.net/start/containers/general-guide)

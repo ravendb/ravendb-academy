@@ -52,6 +52,22 @@ Open the setup wizard in your browser, then:
 3. Paste your Developer license.
 4. Choose the setup mode. For local development, the unsecured setup (**Don't use certificate**) is enough. If the server runs on another machine, or anyone else can reach it, choose a secured setup with certificates.
 
+### Get the files for this lesson
+
+You can clone the whole repository the usual way:
+
+```bash
+git clone https://github.com/ravendb/ravendb-academy.git
+```
+
+Or, if you only want this lesson, use a sparse clone. It downloads just this folder instead of the whole academy (requires Git 2.25 or newer):
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/ravendb/ravendb-academy.git
+cd ravendb-academy
+git sparse-checkout set M01-Getting-Started/L05-Install-RavenDB-on-Linux
+```
+
 ### Learn more
 
 - [Download RavenDB](https://ravendb.net/download)

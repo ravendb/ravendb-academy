@@ -51,6 +51,22 @@ The next time you run a similar query, RavenDB uses this index straight away.
 
 We created a database with Quick Create, loaded the Northwind sample data, explored collections and JSON documents, ran our first RQL query, and saw the auto-index RavenDB created for it. Your first database is ready.
 
+### Get the files for this lesson
+
+You can clone the whole repository the usual way:
+
+```bash
+git clone https://github.com/ravendb/ravendb-academy.git
+```
+
+Or, if you only want this lesson, use a sparse clone. It downloads just this folder instead of the whole academy (requires Git 2.25 or newer):
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/ravendb/ravendb-academy.git
+cd ravendb-academy
+git sparse-checkout set M01-Getting-Started/L08-Your-First-Database
+```
+
 ### Learn more
 
 - [RavenDB documentation: Create Sample Data](https://docs.ravendb.net/studio/database/tasks/create-sample-data)
