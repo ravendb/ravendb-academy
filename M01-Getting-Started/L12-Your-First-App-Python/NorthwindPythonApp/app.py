@@ -6,6 +6,10 @@ class Order:
     def __init__(self, **fields):
         self.__dict__.update(fields)
 
+    @classmethod
+    def from_json(cls, json_dict):
+        return cls(Id=None, **json_dict)
+
 
 store = DocumentStore(urls=["http://localhost:8080"], database="Northwind")
 store.initialize()
