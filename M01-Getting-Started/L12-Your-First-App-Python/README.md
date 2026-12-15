@@ -22,14 +22,6 @@ pip install -r requirements.txt
 
 The client is the [ravendb](https://pypi.org/project/ravendb/) package from PyPI, listed in `requirements.txt`. If you use virtual environments, create and activate one before `pip install`.
 
-> **Optional: `pip` is not recognized?** On Windows, Python is sometimes installed without its `Scripts` folder on the PATH, so the terminal can't find the `pip` command. You don't need to fix the PATH. Run pip through Python instead:
->
-> ```bash
-> python -m pip install -r requirements.txt
-> ```
->
-> `py -m pip install -r requirements.txt` works too.
-
 Now open the project in VS Code (the dot means the current folder):
 
 ```bash
