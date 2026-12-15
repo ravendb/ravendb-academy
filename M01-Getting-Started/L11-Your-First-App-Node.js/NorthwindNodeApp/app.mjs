@@ -46,7 +46,7 @@ console.log("Deleted: " + order.id);
 // Query
 const querySession = store.openSession();
 
-const germanOrders = await querySession.query({ collection: "Orders" })
+const germanOrders = await querySession.query(Order)
     .whereEquals("ShipTo.Country", "Germany")
     .all();
 
